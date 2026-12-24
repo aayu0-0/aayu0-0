@@ -11,24 +11,59 @@
 
 ## 👋 About me
 
-I'm a B.Tech student at **NIT Jalandhar** who likes owning the whole system: the circuit board, the firmware running on it, and the Python that makes sense of its data.
+I'm an **Instrumentation & Control** student at **NIT Jalandhar** who likes owning the whole system: the circuit board, the firmware running on it, and the Python that makes sense of its data.
 
-## 🏆 Highlights
+## 🏆 Trophy shelf
 
-- 💼 **Embedded Systems Intern**, Emertxe (Jun – Jul 2026)
-- 🔬 **R&D Intern**, NIT Jalandhar (Oct 2025 – Mar 2026)
-- 📄 **Research:** motor fault paper (under review), plus work on telling materials apart with a binary IR sensor
+| | |
+|---|---|
+| 🥉 **HackMol 6.0** (2025) | 2nd Runner-Up out of 150+ teams |
+| 🇮🇳 **Smart India Hackathon** | National Finalist two years running (2024, 2025) |
+| 🚀 **ZeAI Hackathon** (2026) | Shortlisted from 600+ teams for the national final |
+
+## 💼 Experience
+
+- **Embedded Systems Intern**, Emertxe (Jun – Jul 2026): STM32 obstacle-warning dashboard
+- **R&D Intern**, NIT Jalandhar (Oct 2025 – Mar 2026): led a 5-member team building IRIS
+
+## 📄 Research (under review)
+
+- **Motor fault diagnosis** on low-cost embedded hardware: 87.4% pooled accuracy (KNN, leave-one-run-out)
+- **Material differentiation** with a binary IR sensor: 8 materials, submitted to IEEE I2MTC 2027
+
+## ⚡ Flagship: ESP32 Logic Analyzer
+
+**8 channels. 5 MHz sampling. Live on your PC over WiFi or UART.** *(team minor project)*
+
+```mermaid
+flowchart LR
+    A[8 inputs] --> B[I2S + DMA<br/>5 MHz] --> C[RLE<br/>compression] --> D[CRC-checked<br/>packets] --> E[PyQt6 app<br/>waveforms + trigger]
+```
+
+Dropped samples are counted and drawn as unknown time, never passed off as signal. → [**See the repo**](https://github.com/aayu0-0/Logic-Analyzer-Minor)
 
 ## 🚀 Featured projects
 
 | Project | What it does |
 |---|---|
-| [**NEXUS**](https://github.com/aayu0-0/NEXUS) | 10 reproducible FreeRTOS fault scenarios on STM32, including priority inversion, with UART event logging |
-| [**RS-485 Automation Gateway**](https://github.com/aayu0-0/ESP32-C3-RS-485-Automation-Gateway) | Compact ESP32-C3 home automation gateway with a mikroBUS-compatible interface, PCB V1–V3 |
-| [**MIRA**](https://github.com/aayu0-0/MIRA) | Computer vision pipeline for facial feature, symmetry and posture analysis |
-| [**EV ADAS Dashboard**](https://github.com/aayu0-0/ev-adas-dashboard_Intern) | STM32F103 firmware: proximity alerts, state machine, CRC16 telemetry, debug shell |
-| [**Motor Fault Monitoring**](https://github.com/aayu0-0/Vibration-Based-Motor-Fault-Monitoring) | Detects and classifies machine faults from vibration |
-| [**BACnet/IP Simulator**](https://github.com/aayu0-0/BACnet-IP-Simulator) | Emulates BACnet devices for building automation |
+| 💥 [**NEXUS**](https://github.com/aayu0-0/NEXUS) | 10 reproducible FreeRTOS fault scenarios on STM32, including priority inversion |
+| 🔌 [**RS-485 Automation Gateway**](https://github.com/aayu0-0/ESP32-C3-RS-485-Automation-Gateway) | ESP32-C3 home automation gateway, mikroBUS-compatible, PCB V1–V3 |
+| 👁️ [**MIRA**](https://github.com/aayu0-0/MIRA) | Computer vision analysis of facial features, symmetry and posture |
+| 🚗 [**EV ADAS Dashboard**](https://github.com/aayu0-0/ev-adas-dashboard_Intern) | STM32F103 firmware with proximity alerts, CRC16 telemetry and a debug shell |
+| 📈 [**Motor Fault Monitoring**](https://github.com/aayu0-0/Vibration-Based-Motor-Fault-Monitoring) | Classifies machine faults from vibration |
+
+<details>
+<summary><b>🧰 More builds: PLC, vision, teardown, team work</b></summary>
+<br/>
+
+- [**PLC Batch Mixing**](https://github.com/aayu0-0/plc-batch-mixing-system): six-state sequence, PID temperature control and latched safety faults in TIA Portal (simulated)
+- [**Camera Frequency Measurement**](https://github.com/aayu0-0/Camera-Frequency-Measurement): vibration frequency from a webcam using ArUco markers and FFT
+- [**SEEED RS485 Reverse Engineering**](https://github.com/aayu0-0/SEEED-RS485-Extension-Board-reverse-engineering-project): taking apart a commercial board to learn its design
+- [**IRIS**](https://github.com/aayu0-0/Iris-Intern): firmware, custom PCB, ML and app, built by a team of 5
+- [**MQTT Sensor Network**](https://github.com/aayu0-0/ESP32-ESP8266-MQTT--Environment): multi-node ESP32/ESP8266
+- [**BACnet/IP Simulator**](https://github.com/aayu0-0/BACnet-IP-Simulator): emulates building automation devices
+
+</details>
 
 ## 🛠️ Toolbox
 
@@ -40,13 +75,16 @@ I'm a B.Tech student at **NIT Jalandhar** who likes owning the whole system: the
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-3A8E3A?style=flat-square)
 ![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square)
+![TIA Portal](https://img.shields.io/badge/TIA_Portal-009999?style=flat-square&logo=siemens&logoColor=white)
+![BACnet](https://img.shields.io/badge/BACnet%2FIP-555555?style=flat-square)
 ![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white)
 
 </div>
 
 ## 🔭 Currently
 
-- Building a logic analyzer
+- Levelling up my ESP32 logic analyzer
 - Designing a driver PCB for an ultrasonic mist maker
 
 <div align="center">
