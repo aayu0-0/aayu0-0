@@ -69,7 +69,7 @@ Dropped samples are counted and drawn as unknown time, never passed off as signa
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,arduino,opencv,git,github,linux,vscode" alt="Skills" />
+<img src="https://skillicons.dev/icons?i=c,cpp,python,arduino,opencv,git,github,vscode" alt="Skills" />
 
 ![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
@@ -85,6 +85,7 @@ Dropped samples are counted and drawn as unknown time, never passed off as signa
 ## 🔭 Currently
 
 - Levelling up my ESP32 logic analyzer
+- Building an analog one to go with it
 - Designing a driver PCB for an ultrasonic mist maker
 
 <div align="center">
