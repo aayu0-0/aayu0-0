@@ -23,6 +23,7 @@ I'm an **Instrumentation & Control** student at **NIT Jalandhar** who likes owni
 
 ## 💼 Experience
 
+- **Industrial Trainee**, International Tractors Limited (Sonalika) (current)
 - **Embedded Systems Intern**, Emertxe (Jun – Jul 2026): STM32 obstacle-warning dashboard
 - **R&D Intern**, NIT Jalandhar (Oct 2025 – Mar 2026): led a 5-member team building IRIS
 
