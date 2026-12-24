@@ -31,16 +31,17 @@ I'm an **Instrumentation & Control** student at **NIT Jalandhar** who likes owni
 - **Motor fault diagnosis** on low-cost embedded hardware: 87.4% pooled accuracy (KNN, leave-one-run-out)
 - **Material differentiation** with a binary IR sensor: 8 materials, submitted to IEEE I2MTC 2027
 
-## ⚡ Flagship: ESP32 Logic Analyzer
+## ⚡ Flagship: ESP32 Instrument
 
-**8 channels. 5 MHz sampling. Live on your PC over WiFi or UART.** *(team minor project)*
+**An analog scope and an 8-channel, 5 MHz logic analyzer on one ESP32.** One firmware, one desktop app, switch by changing tabs. *(team minor project)*
 
 ```mermaid
 flowchart LR
-    A[8 inputs] --> B[I2S + DMA<br/>5 MHz] --> C[RLE<br/>compression] --> D[CRC-checked<br/>packets] --> E[PyQt6 app<br/>waveforms + trigger]
+    A[Analog input] --> B[ADC + DMA<br/>up to 200 kS/s] --> S[USB serial] --> P[PyQt6 app<br/>scope + logic tabs]
+    D[8 digital inputs] --> E[I2S + DMA<br/>5 MHz] --> F[RLE +<br/>CRC packets] --> S
 ```
 
-Dropped samples are counted and drawn as unknown time, never passed off as signal. → [**See the repo**](https://github.com/aayu0-0/Logic-Analyzer-Minor)
+Lost logic samples are reported and drawn as unknown time, never passed off as signal. → [**See the repo**](https://github.com/aayu0-0/Logic-Analyzer-Minor)
 
 ## 🚀 Featured projects
 
@@ -84,8 +85,7 @@ Dropped samples are counted and drawn as unknown time, never passed off as signa
 
 ## 🔭 Currently
 
-- Levelling up my ESP32 logic analyzer
-- Building an analog one to go with it
+- Testing and tuning ESP32 Instrument on real circuits
 - Designing a driver PCB for an ultrasonic mist maker
 
 <div align="center">
